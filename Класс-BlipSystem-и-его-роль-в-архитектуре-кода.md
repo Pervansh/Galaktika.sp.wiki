@@ -20,7 +20,8 @@ _BlipSystem_ - каркас программы. Данный класс явля
 
 ### Смена состояний
 После вызова метода `init()` ведущим состоянием системы будет статического экземпляра `BlipEmptyState`, возвращаемого `BlipState::getBlipEmptyState()`.
-Чтобы изменить состояние ракеты необходимо вызвать метод `void changeState(BlipState* newState, bool removeLast = false)`.\
+Чтобы изменить состояние ракеты необходимо вызвать метод\
+`void changeState(BlipState* newState, bool removeLast = false)`.\
 `newState` - указатель на состояние, сменяющее нынешнее \
 `removeLast` - вызвать ли деструктор для сменяемого состояния
 > removeLast **не должен равняться истине** для экземпляра класса, возвращаемого `BlipState::getBlipEmptyState()`
