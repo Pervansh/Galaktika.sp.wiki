@@ -32,7 +32,7 @@ _BlipSystem_ - каркас программы. Данный класс явля
 
 ### Взаимодействие со системой событий
 BlipSystem реализует методы-оболочки над одноименными методами объектов, реализующих интерфейс `IEventManager`.
-Методы взаимодействия системы событий:
+Методы взаимодействия со системой событий:
 * `void subscribe(BlipSubscriber* sub, const String& type)` - подписка `sub` на событие типа `type`
 * `void unsubscribe(BlipSubscriber* sub, const String& type)` - отписка `sub` от события типа `type`
 * `void notify(const String& type)` - оповестить всех подписчиков типа `type`
