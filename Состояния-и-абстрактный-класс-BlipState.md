@@ -10,6 +10,5 @@
 * `BlipState(BlipSystem* pBlipSystem, String id)`
 * `BlipState(BlipSystem* pBlipSystem, String id, BlipState* nextState)`
 * `virtual void init() = 0` - инициализатор состояния. Вызывается каждый раз при смене состояния системы
-* `virtual void execute() = 0` - метод исполнения логики состояния. Вызывается
-* `void next()`
-* 
+* `virtual void execute() = 0` - метод исполнения логики состояния. Вызывается каждый раз в методе `BlipSystem::execute()`, если данное состояние - ведущее
+* `void next()` - смена текущего состояния на `nextState`
